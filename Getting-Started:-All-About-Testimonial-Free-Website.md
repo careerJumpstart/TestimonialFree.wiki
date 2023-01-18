@@ -44,7 +44,7 @@ VideoPeel
 VideoAsk    
 Boast.io
 
-#### WordPress Plugins ####
+### WordPress Plugins ###
 1/ https://wordpress.org/plugins/strong-testimonials (Open Source)    
 2/ https://wordpress.org/plugins/testimonial-free/
 3/ https://wordpress.org/plugins/site-reviews
