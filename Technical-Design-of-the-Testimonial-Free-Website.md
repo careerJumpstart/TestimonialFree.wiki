@@ -1,19 +1,19 @@
-# GitHub configuration #
+## GitHub configuration ##
 
 
-# What will be the naming conventions #
+## What will be the naming conventions ##
 
 Name of the folders
 Variables names 
 Pre-fix etc. - CJ for Career Jumpstart and TF for Testimonial Free.
 
-# List User Roles #
+## List User Roles ##
 
 1/ Super Administrator 
 2/ People who want to receive testimonials.    
 3/ People who want to submit testimonials.    
 
-# List of pages # 
+## List of pages ##
 
 1/ Create an account, log in, and forget your password  
 2/ Submit testimonials, edit, delete  
@@ -21,11 +21,11 @@ Pre-fix etc. - CJ for Career Jumpstart and TF for Testimonial Free.
 4/ Create embed code to display testimonials on other websites. 
 
 
-# Write the flow of significant steps #
+## Write the flow of significant steps ##
 
-# Write the data flow of significant steps #
+## Write the data flow of significant steps ##
 
-# List database tables #
+## List database tables ##
 
 ## Technology Stack ##
 
