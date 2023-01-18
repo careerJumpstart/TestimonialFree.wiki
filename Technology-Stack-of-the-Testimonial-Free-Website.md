@@ -1,6 +1,6 @@
 Let's pick the technology stack together.
 
-# This is what I have in mind. #
+## This is what I have in mind. ##
 
 1/ HTML, CSS, JavaScript
 2/ React
@@ -13,7 +13,7 @@ Other options
 MongoDB - a NoSQL database
 Tailwind CSS - a utility-first CSS framework
 
-# Code editor #
+## Code editor ##
 
 I suggest that we use VS Code to edit the code.
 
